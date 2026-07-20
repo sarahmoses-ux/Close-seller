@@ -81,7 +81,7 @@ const UpdateProfileScreen: React.FC = () => {
         {/* Avatar with edit badge */}
         <View style={styles.avatarWrap}>
           <Image
-            source={{ uri: 'https://placehold.co/72x72' }}
+            source={require('../../assets/Ellipse 2.png')}
             style={styles.avatar}
           />
           <TouchableOpacity style={styles.editBadge} activeOpacity={0.8}>

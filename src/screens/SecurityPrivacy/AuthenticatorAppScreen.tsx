@@ -32,8 +32,9 @@ const AuthenticatorAppScreen: React.FC = () => {
       </View>
 
       <View style={styles.content}>
+        <Text style={styles.title}>Authenticator App</Text>
         <Image
-          source={{ uri: 'https://placehold.co/220x180' }}
+          source={require('../../assets/Frame 1456-2.png')}
           style={styles.illustration}
         />
         <Text style={styles.title}>Get your code from Google{'\n'}Authenticator App</Text>

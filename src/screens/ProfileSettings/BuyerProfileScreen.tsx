@@ -136,7 +136,7 @@ const BuyerProfileScreen: React.FC = () => {
           onPress={() => navigation.navigate('UpdateProfile')}
         >
           <Image
-            source={{ uri: 'https://placehold.co/56x56' }}
+            source={require('../../assets/Ellipse 2.png')}
             style={styles.avatar}
           />
           <View>

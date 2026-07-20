@@ -181,14 +181,14 @@ const RaiseDisputeScreen: React.FC = () => {
           <Text style={styles.cardHeading}>Order Information</Text>
           <View style={styles.orderRow}>
             <Image
-              source={{ uri: 'https://placehold.co/64x64' }}
+              source={require('../../assets/image 24.png')}
               style={styles.orderImage}
             />
             <View style={{ flex: 1 }}>
               <Text style={styles.orderTitle}>Premium Iphone 17 Pro Max</Text>
               <View style={styles.vendorRow}>
                 <Image
-                  source={{ uri: 'https://placehold.co/16x16' }}
+                  source={require('../../assets/Nigerian electronics vendor profile photo.png')}
                   style={styles.vendorAvatar}
                 />
                 <Text style={styles.vendorName}>TechHub NG</Text>

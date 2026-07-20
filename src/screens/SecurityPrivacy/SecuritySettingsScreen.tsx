@@ -44,7 +44,7 @@ const SecuritySettingsScreen: React.FC = () => {
         <Text style={styles.subtitle}>Add Extra Security with Two-factor Authentication</Text>
 
         <Image
-          source={{ uri: 'https://placehold.co/280x160' }}
+          source={require('../../assets/Frame 1456.png')}
           style={styles.illustration}
         />
 
